@@ -518,5 +518,52 @@ window.learnShopifyEvents = [
       "https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts",
       "https://shopify.dev/docs/apps/build/stores/collaborations"
     ]
+  },
+  {
+    number: 24,
+    date: "2026-12-10",
+    time: "13:51 JST",
+    slug: "20261210_app_security_editions",
+    title: "App security updates and Shopify Editions",
+    summary: {
+      en: "Review the updated ID token guidance, protected customer data access for new custom apps, and how to handle offline token refresh. The session also walks through Shopify Fall ’26 Edition updates for agentic commerce, Canvas, Markets, and POS.",
+      ja: "IDトークンの検証に関する最新ガイダンス、新規カスタムアプリで保護された顧客データへのアクセスを有効にする手順、有効期限付きオフライントークンの更新設計を解説します。Shopify Fall ’26 Editionからは、エージェンティックコマース、Canvas、マーケット、POSの主な更新を紹介します。"
+    },
+    recording: {
+      provider: "YouTube",
+      url: "https://www.youtube.com/watch?v=pzPtfONaD48",
+      embedUrl: "https://www.youtube.com/embed/pzPtfONaD48?feature=oembed"
+    },
+    notes: {
+      en: [
+        {
+          text: "Clarification: Custom apps created on or after December 10, 2026 must enable the protected customer data access they need in the Dev Dashboard. Shopify grants this access immediately for those custom apps. Public apps continue to follow the existing review process.",
+          links: [
+            { label: "Protected customer data access update", url: "https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data" }
+          ]
+        }
+      ],
+      ja: [
+        {
+          text: "補足：2026年12月10日以降に作成したカスタムアプリでは、必要な保護された顧客データへのアクセスをDev Dashboardで有効にします。対象のカスタムアプリは申請後すぐにアクセスでき、パブリックアプリには従来どおり審査が必要です。",
+          links: [
+            { label: "保護された顧客データへのアクセス要件", url: "https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data" }
+          ]
+        }
+      ]
+    },
+    references: [
+      "https://shopify.dev/changelog/posts/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs",
+      "https://community.shopify.dev/t/updated-guidance-for-id-token-handling/40510",
+      "https://shopify.dev/docs/apps/build/authentication-authorization/id-tokens",
+      "https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data",
+      "https://shopify.dev/docs/apps/launch/protected-customer-data",
+      "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+      "https://shopify.dev/docs/apps/build/authentication-authorization/migrate-to-expiring-offline-access-tokens",
+      "https://shopify.dev/changelog/posts/webmcp-support-for-checkout",
+      "https://shopify.dev/changelog/posts/discounts-can-now-be-included-in-rollouts",
+      "https://www.shopify.com/editions/fall2026",
+      "https://help.shopify.com/en/manual/fulfillment/setup/shipping-options/whats-changing-with-shipping"
+    ]
   }
 ];

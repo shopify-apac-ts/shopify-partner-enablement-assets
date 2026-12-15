@@ -13,8 +13,8 @@
     online: "オンライン開催",
     session: "セッション",
     recording: "録画",
-    recordingPending: "録画はWistiaへの移行後に追加します。",
-    recordingLink: "Wistiaで録画を見る",
+    recordingPending: "録画は準備ができ次第掲載します。",
+    recordingLink: (provider) => `${provider}で録画を見る`,
     files: "セッション資料",
     filesPending: "旧アーカイブ内のファイルは移行準備中です。",
     notes: "補足・訂正",
@@ -31,8 +31,8 @@
     online: "Online",
     session: "Session",
     recording: "Recording",
-    recordingPending: "The recording will be added after migration to Wistia.",
-    recordingLink: "Watch the recording on Wistia",
+    recordingPending: "The recording will be added when it is ready.",
+    recordingLink: (provider) => `Watch the recording on ${provider}`,
     files: "Session files",
     filesPending: "Files embedded in the legacy archive are being prepared for migration.",
     notes: "Notes and corrections",
@@ -126,7 +126,7 @@
       frame.setAttribute("allow", "autoplay; fullscreen; picture-in-picture");
       frame.setAttribute("allowfullscreen", "");
       wrapper.append(frame);
-      const recordingLink = element("a", "action-link", labels.recordingLink);
+      const recordingLink = element("a", "action-link", labels.recordingLink(event.recording.provider || "Wistia"));
       recordingLink.href = event.recording.url;
       recordingLink.target = "_blank";
       recordingLink.rel = "noopener";
