@@ -534,6 +534,32 @@ window.learnShopifyEvents = [
       url: "https://www.youtube.com/watch?v=pzPtfONaD48",
       embedUrl: "https://www.youtube.com/embed/pzPtfONaD48?feature=oembed"
     },
+    filesIntro: {
+      en: "Shopify Fall Editions 2026 reference guides (Japanese translations, PDF, 4 pages each)",
+      ja: "Shopify Fall Editions 2026 参考資料（日本語参考訳・PDF・各4ページ）"
+    },
+    files: [
+      {
+        path: "Fall26-Apps-Themes-Agent-Experiences-JA-Original-Design.pdf",
+        en: "Apps, themes, and agent experiences",
+        ja: "アプリ・テーマ・エージェント体験"
+      },
+      {
+        path: "Fall26-Storefront-Discovery-Conversion-JA-Original-Design.pdf",
+        en: "Storefront, product discovery, and conversion",
+        ja: "ストアフロント・商品発見・コンバージョン"
+      },
+      {
+        path: "Fall26-Scale-Complexity-JA-Original-Design.pdf",
+        en: "Managing scale and operational complexity",
+        ja: "事業拡大と運営の複雑化への対応"
+      },
+      {
+        path: "Fall26-Retail-Unified-Commerce-JA-Original-Design.pdf",
+        en: "Retail and unified commerce",
+        ja: "リテールとユニファイドコマース"
+      }
+    ],
     notes: {
       en: [
         {

@@ -142,9 +142,24 @@
     files.setAttribute("aria-labelledby", filesHeading.id);
     files.append(filesHeading);
     if (event.files && event.files.length) {
-      files.append(element("p", "", labels.filesPending));
+      if (event.filesIntro) files.append(element("p", "", event.filesIntro[lang]));
+      if (event.files.some((file) => typeof file === "string")) {
+        files.append(element("p", "", labels.filesPending));
+      }
       const fileList = element("ul", "resource-links");
-      event.files.forEach((file) => fileList.append(element("li", "", file)));
+      event.files.forEach((file) => {
+        if (typeof file === "string") {
+          fileList.append(element("li", "", file));
+          return;
+        }
+        const item = element("li");
+        const link = element("a", "", file[lang]);
+        link.href = (lang === "ja" ? "../" : "./") + file.path;
+        link.target = "_blank";
+        link.rel = "noopener";
+        item.append(link);
+        fileList.append(item);
+      });
       files.append(fileList);
     } else {
       files.append(element("p", "empty-state", labels.noFiles));

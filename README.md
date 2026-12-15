@@ -20,8 +20,8 @@ The static website lives in `docs/` and is published with GitHub Pages:
   and shared session files for the Partner Sales Enablement webinar archive.
 - `docs/assets/index.html` and `docs/assets/ja/index.html`: Reusable resource
   directories for materials that are not tied to a specific event.
-- `docs/learn-shopify-with-pse/`: English and Japanese indexes and detail pages
-  for the Learn Shopify with PSE webinar archive.
+- `docs/learn-shopify-with-pse/`: English and Japanese indexes, detail pages
+  and shared session files for the Learn Shopify with PSE webinar archive.
 - `docs/learn-shopify-with-pse/data.js`: Session metadata, notes and external
   reference links shared by both languages.
 - `docs/_common/styles.css`: Shared styles for both languages.
